@@ -1,0 +1,76 @@
+/* Reset basic styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f2f9ff;
+    color: #333;
+}
+
+/* Flex layout for sticky footer */
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Header and nav */
+header {
+    background-color: #28a745;
+    padding: 15px;
+    color: white;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+/* Main content area */
+main {
+    flex: 1;
+}
+
+/* Content container */
+.container {
+    padding: 30px;
+    text-align: center;
+}
+
+/* Input and button styling */
+input[type="text"] {
+    width: 70%;
+    padding: 10px;
+    margin-right: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* Chat response styling */
+.chat {
+    margin-top: 20px;
+    background-color: #e6f0ff;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* Footer stays at bottom */
+footer {
+    background-color: #28a745;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}

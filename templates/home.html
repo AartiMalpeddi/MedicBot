@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="container">
+    <h2>Welcome to MedicBot</h2>
+    <p>Your friendly virtual assistant for medical advice.</p>
+    <a href="{{ url_for('chatbot') }}"><button>Start Chat</button></a>
+</div>
+{% endblock %}

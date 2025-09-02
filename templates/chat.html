@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="container">
+    <h2>Chat with MedicBot 🩺</h2>
+    <form method="POST">
+        <input type="text" name="query" placeholder="Describe your symptoms..." required>
+        <button type="submit">Ask</button>
+    </form>
+    {% if response %}
+    <div class="chat">
+        <p><strong>You:</strong> {{ user_input }}</p>
+        <p><strong>MedicBot:</strong> {{ response }}</p>
+    </div>
+    {% endif %}
+</div>
+{% endblock %}
